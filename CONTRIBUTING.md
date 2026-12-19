@@ -87,7 +87,7 @@ on GitHub consists of several projects.  There are two types of projects:
  -  .NET projects under the umbrella of *Libplanet.sln*
  -  TypeScript/JavaScript project under the [Yarn 3 workspace]
 
-[Yarn 3 workspace]: https://yarnpkg.com/features/workspaces
+[Yarn 3 workspace]: https://yarnpkg.com/concepts/workspaces
 
 
 ### .NET projects
